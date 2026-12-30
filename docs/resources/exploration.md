@@ -8,6 +8,8 @@ description: |-
 
 # logtail_exploration (Resource)
 
+> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this resource is [`betterstack_exploration`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/exploration). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+
 This resource allows you to create, modify, and delete Explorations in Better Stack Telemetry. Explorations are interactive charts with queries and variables.
 
 ## Example Usage

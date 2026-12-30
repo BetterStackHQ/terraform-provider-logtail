@@ -8,6 +8,8 @@ description: |-
 
 # logtail_source (Data Source)
 
+> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this data source is [`betterstack_source`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/source). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+
 This Data Source allows you to look up existing Sources using their table name. The table name is shown on the Source settings page on telemetry.betterstack.com or you can list all your existing sources via the [Sources API](https://betterstack.com/docs/logs/api/list-all-existing-sources/).
 
 ## Example Usage

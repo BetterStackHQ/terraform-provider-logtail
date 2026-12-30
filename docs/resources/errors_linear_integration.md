@@ -8,6 +8,8 @@ description: |-
 
 # logtail_errors_linear_integration (Resource)
 
+> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this resource is [`betterstack_errors_linear_integration`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/errors_linear_integration). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+
 This resource manages the settings of an existing Error tracking Linear integration: which errors it files as Linear issues, and with which properties. Connecting an integration needs authorization in the Better Stack UI, so this resource doesn't create one. It adopts the integration given by `integration_id`, applies the settings in your configuration and leaves every setting you don't configure as it is. Destroying the resource only removes it from Terraform state: the integration stays connected with its current settings. You can also import an integration by its ID.
 
 ## Example Usage

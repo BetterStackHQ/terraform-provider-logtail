@@ -8,6 +8,8 @@ description: |-
 
 # logtail_dashboard_template (Data Source)
 
+> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this data source is [`betterstack_dashboard_template`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/dashboard_template). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+
 This data source allows you to look up dashboard templates by ID or name. For more information about dashboard templates check https://betterstack.com/dashboards/
 
 ## Example Usage

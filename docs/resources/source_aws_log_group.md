@@ -8,6 +8,8 @@ description: |-
 
 # logtail_source_aws_log_group (Resource)
 
+> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this resource is [`betterstack_aws_log_group_subscription`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/aws_log_group_subscription). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+
 Manages one explicit CloudWatch log-group subscription override for an AWS source. The override may be created before AWS discovery finds the group. Destroying it returns the group to the source's automatic behavior.
 
 ## Example Usage

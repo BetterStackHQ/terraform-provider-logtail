@@ -9,6 +9,8 @@ description: |-
 
 [Better Stack Telemetry](https://telemetry.betterstack.com) provider provides resources to interact with the [Telemetry API](https://betterstack.com/docs/logs/api/getting-started/).
 
+> **[Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest)**: one provider and one API token for every Better Stack product, from uptime monitoring and on-call to logs, metrics and errors. This provider keeps getting bug fixes, and new features go into the Better Stack provider. The Better Stack CLI moves your existing resources to it with `betterstack terraform migrate`, without recreating them: follow the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
+
 ## Installation
 
 ```terraform

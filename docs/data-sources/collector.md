@@ -8,6 +8,8 @@ description: |-
 
 # logtail_collector (Data Source)
 
+> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this data source is [`betterstack_collector`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/collector). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+
 This Data Source allows you to look up existing Collectors by name.
 
 ## Example Usage

@@ -8,6 +8,8 @@ description: |-
 
 # logtail_dashboard_group (Data Source)
 
+> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this data source is [`betterstack_dashboard_group`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/dashboard_group). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+
 This data source allows you to get information about a Dashboard Group in Better Stack Telemetry.
 
 ## Example Usage

@@ -9,6 +9,8 @@ description: |-
 
 # logtail_source_aws_account (Resource)
 
+> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this resource is [`betterstack_source_aws_account`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/source_aws_account). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+
 Links an AWS account to an `aws` platform `logtail_source` by pasting back the CloudFormation role ARN / external ID (or reusing an already-connected account).
 
 The credentials are write-only - the API never returns them, so they aren't refreshed into Terraform state. Destroying this resource only removes it from state; the AWS account stays linked to the source until the source itself is destroyed.

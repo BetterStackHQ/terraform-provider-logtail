@@ -8,6 +8,8 @@ description: |-
 
 # logtail_errors_application_group (Resource)
 
+> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this resource is [`betterstack_application_group`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/application_group). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+
 This resource allows you to create, modify, and delete your Errors application groups. For more information about the Errors API check https://betterstack.com/docs/errors/api/applications-groups/create/
 
 ## Example Usage

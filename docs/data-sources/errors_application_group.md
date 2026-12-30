@@ -8,6 +8,8 @@ description: |-
 
 # logtail_errors_application_group (Data Source)
 
+> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this data source is [`betterstack_application_group`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/application_group). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+
 This Data Source allows you to look up existing Errors application groups using their name. For more information about the Errors API check https://betterstack.com/docs/errors/api/applications-groups/list/
 
 ## Example Usage
