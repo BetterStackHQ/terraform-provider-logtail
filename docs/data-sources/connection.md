@@ -8,7 +8,7 @@ description: |-
 
 # logtail_connection (Data Source)
 
-> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this data source is [`betterstack_connection`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/connection). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+> The [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) replaces this provider. There, this data source is [`betterstack_connection`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/connection). To move your existing resources without recreating them, follow the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
 
 This data source allows you to retrieve information about ClickHouse connections. For more information about the Connection API check https://betterstack.com/docs/logs/api/connections/
 

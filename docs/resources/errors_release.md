@@ -8,7 +8,7 @@ description: |-
 
 # logtail_errors_release (Resource)
 
-> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this resource is [`betterstack_release`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/release). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+> The [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) replaces this provider. There, this resource is [`betterstack_release`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/release). To move your existing resources without recreating them, follow the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
 
 This resource allows you to register releases of your Errors applications, the moment they deploy, before their first error arrives. Releases are append-only history: bumping `version` registers a new release and leaves the previous ones in place, and destroying the resource only drops it from Terraform state. Remove a release registered by accident from the Better Stack UI or with `DELETE /api/v1/releases/{id}`.
 

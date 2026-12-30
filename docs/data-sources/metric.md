@@ -8,7 +8,7 @@ description: |-
 
 # logtail_metric (Data Source)
 
-> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this data source is [`betterstack_extracted_metric`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/extracted_metric). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+> The [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) replaces this provider. There, this data source is [`betterstack_extracted_metric`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/extracted_metric). To move your existing resources without recreating them, follow the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
 
 This Data Source allows you to look up existing Metrics using their name. You can list all your existing metrics via the [Metrics API](https://betterstack.com/docs/logs/api/list-all-existing-metrics/).
 
