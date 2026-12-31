@@ -8,7 +8,7 @@ description: |-
 
 # logtail_dashboard_alert (Data Source)
 
-> The [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) replaces this provider. There, this data source is [`betterstack_alert`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/alert). To move your existing resources without recreating them, follow the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
+> Use [`betterstack_alert`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/alert) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this data source. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
 
 This data source allows you to get information about an Alert on a Dashboard Chart in Better Stack Telemetry.
 

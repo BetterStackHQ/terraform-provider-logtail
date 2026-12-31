@@ -8,7 +8,7 @@ description: |-
 
 # logtail_metric (Resource)
 
-> The [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) replaces this provider. There, this resource is [`betterstack_extracted_metric`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/extracted_metric). To move your existing resources without recreating them, follow the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
+> Use [`betterstack_extracted_metric`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/extracted_metric) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this resource. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
 
 This resource allows you to create, update and delete Metrics and Labels. Import an existing metric using a composite ID in the `source_id/metric_id` format.
 
