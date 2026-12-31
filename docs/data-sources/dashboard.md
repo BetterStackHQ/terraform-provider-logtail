@@ -8,7 +8,7 @@ description: |-
 
 # logtail_dashboard (Data Source)
 
-> Use [`betterstack_dashboard`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/dashboard) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this data source. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
+> Use [`betterstack_dashboard`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/dashboard) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this data source. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
 
 This data source allows you to look up existing dashboards using their ID or name. For more information about the Dashboard API check https://betterstack.com/docs/logs/api/dashboards/
 

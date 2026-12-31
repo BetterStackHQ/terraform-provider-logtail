@@ -9,7 +9,7 @@ description: |-
 
 # logtail_source_gcp_project (Resource)
 
-> Use [`betterstack_source_gcp_project`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/source_gcp_project) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this resource. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
+> Use [`betterstack_source_gcp_project`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/source_gcp_project) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this resource. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
 
 Links a GCP project to a `gcp` platform `logtail_source` by pasting back the project ID / project number after Workload Identity Federation has been configured by the Better Stack GCP Terraform module or setup script (or by reusing an already-connected project).
 

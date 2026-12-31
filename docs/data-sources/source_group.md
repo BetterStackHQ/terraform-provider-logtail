@@ -8,7 +8,7 @@ description: |-
 
 # logtail_source_group (Data Source)
 
-> Use [`betterstack_source_group`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/source_group) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this data source. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
+> Use [`betterstack_source_group`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/source_group) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this data source. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
 
 This data source allows you to get information about a Source Group. For more information about the Source Groups API check https://betterstack.com/docs/logs/api/
 
