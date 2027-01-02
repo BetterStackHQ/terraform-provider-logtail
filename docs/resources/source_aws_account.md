@@ -9,7 +9,7 @@ description: |-
 
 # logtail_source_aws_account (Resource)
 
-> Use [`betterstack_source_aws_account`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/source_aws_account) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this resource. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
+> Use [betterstack_source_aws_account](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/source_aws_account) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this resource. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
 
 Links an AWS account to an `aws` platform `logtail_source` by pasting back the CloudFormation role ARN / external ID (or reusing an already-connected account).
 

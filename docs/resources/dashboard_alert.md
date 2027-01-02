@@ -8,7 +8,7 @@ description: |-
 
 # logtail_dashboard_alert (Resource)
 
-> Use [`betterstack_alert`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/alert) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this resource. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
+> Use [betterstack_alert](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/alert) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this resource. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
 
 This resource allows you to create, modify, and delete Alerts on Dashboard Charts in Better Stack Telemetry. New alerts can be created on line, bar, tail, and table charts; Number charts don't accept new alerts.
 

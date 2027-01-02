@@ -8,7 +8,7 @@ description: |-
 
 # logtail_collector (Data Source)
 
-> Use [`betterstack_collector`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/collector) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this data source. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
+> Use [betterstack_collector](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/collector) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this data source. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
 
 This Data Source allows you to look up existing Collectors by name.
 
