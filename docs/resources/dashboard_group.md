@@ -8,6 +8,8 @@ description: |-
 
 # logtail_dashboard_group (Resource)
 
+> Use the [betterstack_dashboard_group](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/dashboard_group) resource in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this one. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
+
 This resource allows you to create, modify, and delete Dashboard Groups. Dashboard Groups help organize dashboards in Better Stack Telemetry.
 
 ## Example Usage

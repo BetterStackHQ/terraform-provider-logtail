@@ -8,6 +8,8 @@ description: |-
 
 # logtail_dashboard (Resource)
 
+> Use the [betterstack_dashboard](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/dashboard) resource in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this one. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
+
 This resource allows you to create and manage dashboards. Use 'data' for import mode (JSON blob, re-created on change) or individual fields for CRUD mode (updatable). For more information about the Dashboard API check https://betterstack.com/docs/logs/api/dashboards/
 
 ## Example Usage

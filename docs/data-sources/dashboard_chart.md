@@ -8,6 +8,8 @@ description: |-
 
 # logtail_dashboard_chart (Data Source)
 
+> Use the [betterstack_dashboard_chart](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/dashboard_chart) data source in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this one. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
+
 This data source allows you to get information about a Chart in a Dashboard in Better Stack Telemetry.
 
 ## Example Usage
