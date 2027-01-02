@@ -8,7 +8,7 @@ description: |-
 
 # logtail_source_aws_log_group (Resource)
 
-> Use [betterstack_aws_log_group_subscription](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/aws_log_group_subscription) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this resource. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
+> Use the [betterstack_aws_log_group_subscription](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/aws_log_group_subscription) resource in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this one. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
 
 Manages one explicit CloudWatch log-group subscription override for an AWS source. The override may be created before AWS discovery finds the group. Destroying it returns the group to the source's automatic behavior.
 

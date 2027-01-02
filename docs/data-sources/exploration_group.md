@@ -8,7 +8,7 @@ description: |-
 
 # logtail_exploration_group (Data Source)
 
-> Use [betterstack_exploration_group](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/exploration_group) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this data source. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
+> Use the [betterstack_exploration_group](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/exploration_group) data source in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this one. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
 
 This data source allows you to get information about an Exploration Group in Better Stack Telemetry.
 

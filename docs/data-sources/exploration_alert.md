@@ -8,7 +8,7 @@ description: |-
 
 # logtail_exploration_alert (Data Source)
 
-> Use [betterstack_alert](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/alert) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this data source. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
+> Use the [betterstack_alert](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/alert) data source in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this one. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
 
 This data source allows you to get information about an Alert on an Exploration in Better Stack Telemetry.
 
